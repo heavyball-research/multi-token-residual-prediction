@@ -2,6 +2,7 @@
 
 <img src="figs/title_figure.png" alt="Multi-Token Residual Prediction" width="500"/>
 
+[![NeurIPS 2026](https://img.shields.io/badge/NeurIPS-2026-8A2BE2.svg?style=for-the-badge)](https://neurips.cc/)
 [![arXiv](https://img.shields.io/badge/arXiv-2605.18817-b31b1b.svg?style=for-the-badge&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2605.18817)
 [![Models](https://img.shields.io/badge/🤗_Models-MRP-FFD21E.svg?style=for-the-badge)](https://huggingface.co/collections/heavyball/sdar-mrp)
 [<img src="figs/sglang-badge.svg" alt="SGLang Inference"/>](https://github.com/heavyball-research/sglang)
@@ -10,6 +11,8 @@
 
 **Multi-token Residual Prediction (MRP)** is a 
 lightweight draft module that learns to predict several future denoising steps from a single target-model forward pass, enabling speculative-style decoding that yields the same outputs with substantially fewer target-model calls.
+
+> 🎉 MRP has been accepted to **NeurIPS 2026**.
 
 <p align="center">
   <img src="figs/method.png" alt="MRP method overview" width="800"/>
@@ -72,7 +75,7 @@ python scripts/test_generation.py
 
 ## Pretrained Models
 
-We release MRP-trained checkpoints under [`heavyball/SDAR-MRP`](https://huggingface.co/collections/heavyball/sdar-mrp) at two scales (1.7B, 4B, 8B), each in three variants:
+We release MRP-trained checkpoints under [`heavyball/SDAR-MRP`](https://huggingface.co/collections/heavyball/sdar-mrp) at three scales (1.7B, 4B, 8B), each in three variants:
 
 | Variant | Repo suffix | Training |
 | --- | --- | --- |
@@ -87,10 +90,10 @@ Pass any of these IDs as `MODEL_PATH=` to the train/eval scripts, or as `model_p
 If you find this repository helpful, please consider citing:
 
 ```bibtex
-@article{xu2026mrp,
+@inproceedings{xu2026mrp,
     title     = {Multi-Token Residual Prediction},
     author    = {Xu, Yufeng and Bao, Zishuo and Wang, Qian and Zhang, Zeshen and Zhang, Haoqi and Peng, Bowen and Li, Ang and Chalamala, Rahul and Lu, Yucheng},
-    journal   = {arXiv preprint arXiv:XXXX.XXXXX},
+    booktitle = {Advances in Neural Information Processing Systems (NeurIPS)},
     year      = {2026}
 }
 ```
